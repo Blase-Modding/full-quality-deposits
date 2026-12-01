@@ -1,0 +1,9 @@
+# MSVC and CMake build output
+*.obj
+*.exp
+*.lib
+*.dll
+*.pdb
+*.ilk
+cmake-out/
+.vs/
